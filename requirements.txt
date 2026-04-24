@@ -1,0 +1,10 @@
+streamlit
+langchain
+langchain-groq
+langchain-core
+chromadb
+sentence-transformers
+pandas
+requests
+beautifulsoup4
+python-dotenv
